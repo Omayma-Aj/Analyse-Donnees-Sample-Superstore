@@ -19,7 +19,7 @@ Analyser les ventes d'une chaîne de magasins américaine (jeu de données **Sam
 ## 📁 Structure du dépôt
 
 ```
-├── code_projet.ipynb        # Notebook Jupyter : tout le code de l'analyse
+├── Notebook.ipynb        # Notebook Jupyter : tout le code de l'analyse
 ├── data/
 │   └── Sample_Superstore.csv  # Jeu de données utilisé
 ├── figures/                 # Graphiques générés automatiquement par le notebook
