@@ -149,7 +149,7 @@ Effet des tranches de remise sur le profit, États les plus déficitaires, saiso
 ## 👩‍💻 Auteures
 
 - **Omayma Abdeljebbar**
-- **Merieme Belabbas**
+
 
 Encadrant : **M. Taha-Amine Miri**
 
